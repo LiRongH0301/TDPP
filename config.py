@@ -1,0 +1,61 @@
+from dataclasses import dataclass
+
+
+@dataclass
+class Config:
+    dataset: str
+    data_norm: str
+    n_views: int
+    n_classes: int
+    n_sample: int
+    encoder_dim: list
+    drop_rate: float
+    embed_dim: int
+    tau_P: float
+    tau_c: float
+    lambda_rec: float
+    lambda_cross: float
+    lambda_con: float
+    lambda_align: float
+    projection_dim: int
+    teacher_mask_prob: float
+    kmeans_interval: int
+    teacher_epochs: int
+    teacher_lr: float
+    teacher_min_lr: float
+    teacher_momentum: float
+    teacher_warmup: int
+    teacher_weight_decay: float
+    prompt_dim: int
+    cvp_iterations: int
+    msa_layers: int
+    msa_nhead: int
+    lambda_f: float
+    lambda_p: float
+    tau_s: float
+    lambda_feat: float
+    student_epochs: int
+    student_lr: float
+    student_min_lr: float
+    student_warmup: int
+    student_weight_decay: float
+    stu_aug_noise: float
+    mae_mask_prob: float
+    mask_cardinality: str
+    tau_q: float
+    tau_omega: float
+    tau_t: float
+    topo_k: int
+    topo_k_prime: int
+    topo_H: int
+    topo_density_threshold: float
+    topo_min_k: int
+    lambda_q_feat: float
+    lambda_topo: float
+    batch_size: int
+    device: str
+    print_freq: int
+    num_workers: int
+    pin_mem: bool
+    seed: int
+    missing_rate: float
